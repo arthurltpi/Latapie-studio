@@ -50,6 +50,16 @@
     "thumbnail": "https://res.cloudinary.com/dztr6sgjn/video/upload/so_0,w_600/v1779923739/latapie-studio/Nasse_resolution_tyupnb.jpg"
   },
   {
+    "id": "yt_xqNqxuBH4lk",
+    "url": "https://www.youtube.com/watch?v=xqNqxuBH4lk",
+    "type": "youtube",
+    "format": "video",
+    "ytId": "xqNqxuBH4lk",
+    "title": "Vidéo YouTube",
+    "category": "Événement",
+    "thumbnail": "https://img.youtube.com/vi/xqNqxuBH4lk/maxresdefault.jpg"
+  },
+  {
     "id": "latapie-studio/DSC08319_zfev4i",
     "url": "https://res.cloudinary.com/dztr6sgjn/image/upload/v1779922943/latapie-studio/DSC08319_zfev4i.jpg",
     "type": "image",
