@@ -40,16 +40,6 @@
     "thumbnail": "https://img.youtube.com/vi/FGnVeav4Zlg/maxresdefault.jpg"
   },
   {
-    "id": "latapie-studio/Nasse_resolution_tyupnb",
-    "url": "https://res.cloudinary.com/dztr6sgjn/video/upload/v1779923739/latapie-studio/Nasse_resolution_tyupnb.mp4",
-    "type": "video",
-    "format": "video",
-    "ytId": "",
-    "title": "Maje X HotWheels",
-    "category": "Événement",
-    "thumbnail": "https://res.cloudinary.com/dztr6sgjn/video/upload/so_0,w_600/v1779923739/latapie-studio/Nasse_resolution_tyupnb.jpg"
-  },
-  {
     "id": "yt_xqNqxuBH4lk",
     "url": "https://www.youtube.com/watch?v=xqNqxuBH4lk",
     "type": "youtube",
@@ -58,6 +48,16 @@
     "title": "Paella Domaine Barbanau",
     "category": "Événement",
     "thumbnail": "https://img.youtube.com/vi/xqNqxuBH4lk/maxresdefault.jpg"
+  },
+  {
+    "id": "yt_y4nzsREjFG0",
+    "url": "https://www.youtube.com/watch?v=y4nzsREjFG0",
+    "type": "youtube",
+    "format": "video",
+    "ytId": "y4nzsREjFG0",
+    "title": "MAJE",
+    "category": "Événement",
+    "thumbnail": "https://img.youtube.com/vi/y4nzsREjFG0/hqdefault.jpg"
   },
   {
     "id": "latapie-studio/DSC08319_zfev4i",
