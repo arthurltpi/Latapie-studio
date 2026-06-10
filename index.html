@@ -610,6 +610,8 @@ function addYoutube(){
   const ytId=extractYoutubeId(val);
   if(!ytId){showToast('Lien YouTube invalide');return;}
   const autoCategory=activeFilter!=='all'?activeFilter:'';
+  // Try hqdefault as fallback for Shorts (maxresdefault often missing)
+  const thumbnail='https://img.youtube.com/vi/'+ytId+'/hqdefault.jpg';
   const item={
     id:'yt_'+ytId,
     type:'youtube',
@@ -617,7 +619,7 @@ function addYoutube(){
     ytId: ytId,
     url:'https://www.youtube.com/watch?v='+ytId,
     blobUrl:'https://www.youtube.com/watch?v='+ytId,
-    thumbnail:'https://img.youtube.com/vi/'+ytId+'/maxresdefault.jpg',
+    thumbnail: thumbnail,
     title:'Vidéo YouTube',
     category: autoCategory
   };
@@ -804,10 +806,11 @@ function renderGrid(){
     ov.innerHTML=`<div class="media-name">${item.title||'Sans titre'}</div><div class="media-cat">${item.category||'— Non catégorisé'}</div>`;
 
     if(item.type==='youtube'){
-      // YouTube thumbnail as background
+      // YouTube thumbnail — use hqdefault which works for both videos and Shorts
       const img=document.createElement('img');
-      img.src=item.thumbnail;img.alt=item.title;img.loading='lazy';
-      img.onerror=function(){this.src='https://img.youtube.com/vi/'+item.ytId+'/hqdefault.jpg'};
+      img.src='https://img.youtube.com/vi/'+item.ytId+'/hqdefault.jpg';
+      img.alt=item.title;img.loading='lazy';
+      img.onerror=function(){this.src='https://img.youtube.com/vi/'+item.ytId+'/mqdefault.jpg'};
       const pi=document.createElement('div');pi.className='video-play-icon';
       pi.style.cssText='position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;background:rgba(255,0,0,0.85);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;color:#fff;pointer-events:none;z-index:2';
       pi.textContent='▶';
